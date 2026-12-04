@@ -1,0 +1,23 @@
+# Maven & Java build outputs
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*.log
