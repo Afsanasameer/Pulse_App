@@ -25,3 +25,7 @@ dist/
 *.log
 *.db
 *.sqlite
+
+# Demo recordings
+*.mov
+*.mp4
