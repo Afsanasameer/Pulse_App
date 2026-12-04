@@ -85,7 +85,7 @@ export function CallScreen({ token, initialCall, onFinished }: CallScreenProps) 
             style={styles.doneBtn}
             onPress={() => onFinished(currentBalance)}
           >
-            <Text style={styles.doneText}>Back to Wallet</Text>
+            <Text style={styles.doneText}>Back to Calls</Text>
           </Pressable>
         </View>
       ) : (
