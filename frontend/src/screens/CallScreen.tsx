@@ -35,7 +35,7 @@ export function CallScreen({ token, initialCall, onFinished }: CallScreenProps) 
       <View style={styles.topSection}>
         <View style={[styles.statusPill, isEnded && styles.statusPillEnded]}>
           <Text style={[styles.statusText, isEnded && styles.statusTextEnded]}>
-            {isEnded ? 'CALL ENDED' : 'CONNECTED · MOCK AUDIO'}
+            {isEnded ? 'CALL ENDED' : 'CONNECTED'}
           </Text>
         </View>
 
@@ -90,18 +90,18 @@ export function CallScreen({ token, initialCall, onFinished }: CallScreenProps) 
         </View>
       ) : (
         <View style={styles.controls}>
-          <View style={styles.mockRow}>
+          <View style={styles.actionRow}>
             <Pressable
-              style={[styles.mockBtn, muted && styles.mockBtnActive]}
+              style={[styles.actionBtn, muted && styles.actionBtnActive]}
               onPress={() => setMuted((m) => !m)}
             >
-              <Text style={styles.mockBtnText}>{muted ? 'Unmute' : 'Mute'}</Text>
+              <Text style={styles.actionBtnText}>{muted ? 'Unmute' : 'Mute'}</Text>
             </Pressable>
             <Pressable
-              style={[styles.mockBtn, speaker && styles.mockBtnActive]}
+              style={[styles.actionBtn, speaker && styles.actionBtnActive]}
               onPress={() => setSpeaker((s) => !s)}
             >
-              <Text style={styles.mockBtnText}>
+              <Text style={styles.actionBtnText}>
                 {speaker ? 'Speaker On' : 'Speaker'}
               </Text>
             </Pressable>

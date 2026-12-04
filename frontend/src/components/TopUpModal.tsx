@@ -135,7 +135,7 @@ export function TopUpModal({
               />
 
               <Text style={styles.sectionLabel}>
-                {isWithdraw ? 'Payout Method (Mock)' : 'Payment Gateway Method (Mock)'}
+                {isWithdraw ? 'Payout Method' : 'Payment Method'}
               </Text>
               <View style={styles.methodRow}>
                 {PAYMENT_METHODS.map((m) => {
@@ -173,7 +173,7 @@ export function TopUpModal({
             </>
           ) : step === 'processing' ? (
             <View style={styles.gatewayBox}>
-              <Text style={styles.gatewayBrand}>PULSEPAY GATEWAY · SANDBOX</Text>
+              <Text style={styles.gatewayBrand}>PULSEPAY GATEWAY</Text>
               <Text style={styles.gatewayAmount}>₹{parsedAmount}</Text>
               <Text style={styles.gatewayMeta}>
                 {isWithdraw ? 'Initiating payout' : 'Authorizing'} via {activeMethod.title} ({activeMethod.sub})

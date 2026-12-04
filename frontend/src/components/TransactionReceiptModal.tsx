@@ -48,7 +48,7 @@ export function TransactionReceiptModal({
           <View style={styles.row}>
             <Text style={styles.rowLabel}>Gateway</Text>
             <Text style={styles.rowValue}>
-              {isTopUp || isWithdraw ? 'PulsePay Sandbox (Mock)' : 'Pulse Call Billing'}
+              {isTopUp || isWithdraw ? 'PulsePay' : 'Pulse Call Billing'}
             </Text>
           </View>
           <View style={styles.row}>

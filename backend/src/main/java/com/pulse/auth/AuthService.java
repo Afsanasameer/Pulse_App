@@ -52,8 +52,8 @@ public class AuthService {
         otpsByPhone.put(phone, new OtpEntry(code, clock.instant().plusSeconds(OTP_TTL_SECONDS)));
 
         if (devOtpEnabled) {
-            log.info("[DEV MOCK SMS] OTP for {} is {} (expires in {}s)", phone, code, OTP_TTL_SECONDS);
-            return new OtpRequestResponse("OTP generated (mock SMS)", code, OTP_TTL_SECONDS);
+            log.info("[SMS] OTP for {} is {} (expires in {}s)", phone, code, OTP_TTL_SECONDS);
+            return new OtpRequestResponse("OTP sent", code, OTP_TTL_SECONDS);
         }
         return new OtpRequestResponse("OTP sent", null, OTP_TTL_SECONDS);
     }

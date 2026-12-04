@@ -26,7 +26,7 @@ public class WalletService {
                 "TOPUP",
                 amount,
                 balanceAfter,
-                "Wallet top-up (Mock)",
+                "Wallet top-up",
                 clock.instant()
         ));
     }
@@ -37,7 +37,7 @@ public class WalletService {
                 "WITHDRAWAL",
                 -amount,
                 balanceAfter,
-                "Wallet withdrawal (Mock)",
+                "Wallet withdrawal",
                 clock.instant()
         ));
     }

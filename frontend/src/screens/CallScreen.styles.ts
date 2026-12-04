@@ -88,23 +88,23 @@ export const styles = StyleSheet.create({
   controls: {
     gap: 14,
   },
-  mockRow: {
+  actionRow: {
     flexDirection: 'row',
     gap: 12,
   },
-  mockBtn: {
+  actionBtn: {
     flex: 1,
     backgroundColor: '#1E293B',
     paddingVertical: 14,
     borderRadius: 12,
     alignItems: 'center',
   },
-  mockBtnActive: {
+  actionBtnActive: {
     backgroundColor: '#334155',
     borderWidth: 1,
     borderColor: '#60A5FA',
   },
-  mockBtnText: {
+  actionBtnText: {
     color: '#F8FAFC',
     fontWeight: '600',
     fontSize: 15,
