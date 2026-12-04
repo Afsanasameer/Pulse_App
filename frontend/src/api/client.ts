@@ -8,8 +8,12 @@ import {
   WalletTransaction,
 } from '../types/pulse';
 
+const API_PORT = process.env.EXPO_PUBLIC_API_PORT || '8080';
+
 const DEFAULT_BASE_URL =
-  Platform.OS === 'android' ? 'http://10.0.2.2:8080' : 'http://localhost:8080';
+  Platform.OS === 'android'
+    ? `http://10.0.2.2:${API_PORT}`
+    : `http://localhost:${API_PORT}`;
 
 export const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || DEFAULT_BASE_URL;
 
