@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Pulse",
+    "slug": "pulse-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
